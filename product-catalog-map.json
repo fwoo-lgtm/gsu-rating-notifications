@@ -36,6 +36,69 @@
       ],
       "basis": "Course is about the Skilljar product itself (Skilljar Admin Professional Exam)",
       "inferred_on": "2026-11-27"
+    },
+    "px-analytics": {
+      "codes": [
+        "PX"
+      ],
+      "basis": "title prefix 'PX:'",
+      "inferred_on": "2026-12-04"
+    },
+    "cs-end-user-introduction-to-the-customer-360-c360": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-12-04"
+    },
+    "cs-end-user-introduction-to-timeline": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-12-04"
+    },
+    "cs-end-user-introduction-to-cockpit": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-12-04"
+    },
+    "cs-end-user-introduction-to-gainsight-home": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-12-04"
+    },
+    "cs-end-user-introduction-to-reports-dashboards": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-12-04"
+    },
+    "cs-end-user-introduction-to-success-plans": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-12-04"
+    },
+    "cs-end-user-introduction-to-scorecards": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-12-04"
+    },
+    "creating-and-managing-groups": {
+      "codes": [
+        "CC"
+      ],
+      "basis": "title prefix 'CC:'",
+      "inferred_on": "2026-12-04"
     }
   }
 }
