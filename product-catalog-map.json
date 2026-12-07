@@ -99,6 +99,13 @@
       ],
       "basis": "title prefix 'CC:'",
       "inferred_on": "2026-12-04"
+    },
+    "skilljar-prepare-for-your-lms-migration": {
+      "codes": [
+        "SJ"
+      ],
+      "basis": "Course is about the Skilljar product itself (LMS migration to Skilljar)",
+      "inferred_on": "2026-12-07"
     }
   }
 }
