@@ -106,6 +106,20 @@
       ],
       "basis": "Course is about the Skilljar product itself (LMS migration to Skilljar)",
       "inferred_on": "2026-12-07"
+    },
+    "cs-end-user-day-in-the-life-of-how-a-csm-uses-gainsight": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-12-10"
+    },
+    "digital-hub-analytics": {
+      "codes": [
+        "CC"
+      ],
+      "basis": "title prefix 'CC:'",
+      "inferred_on": "2026-12-10"
     }
   }
 }
