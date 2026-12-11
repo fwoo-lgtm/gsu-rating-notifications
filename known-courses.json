@@ -1,5 +1,5 @@
 {
- "refreshed_at": "2026-12-07T13:20:00Z",
+ "refreshed_at": "2026-12-11T13:20:00Z",
  "titles_lazy": true,
  "courses": [
   {
@@ -3522,6 +3522,36 @@
    "course_id": "176xmj14vpfur",
    "slug": "cc-show-the-roi-of-your-community",
    "title": "CC: Show the ROI of Your Community",
+   "average_rating": null
+  },
+  {
+   "course_id": "335a54jhy33f4",
+   "slug": "gainsight-customer-retention-platform-pitch-marketing-team",
+   "title": "Gainsight Customer Retention Platform Pitch - Marketing Team",
+   "average_rating": null
+  },
+  {
+   "course_id": "2kpd73odfr0wb",
+   "slug": "proving-cs-value-course-4-make-it-stick",
+   "title": "Proving CS Value: Course 4 - Make It Stick",
+   "average_rating": null
+  },
+  {
+   "course_id": "1xxtidzr1vdmc",
+   "slug": "proving-cs-value-course-3-get-in-the-room-and-make-it-land",
+   "title": "Proving CS Value: Course 3 - Get in the Room and Make It Land",
+   "average_rating": null
+  },
+  {
+   "course_id": "2vses69yuq8m",
+   "slug": "proving-cs-value-course-2-build-the-business-case",
+   "title": "Proving CS Value: Course 2 - Build the Business Case",
+   "average_rating": null
+  },
+  {
+   "course_id": "1qnhk9ahpu1xc",
+   "slug": "proving-cs-value-course-1-know-what-youre-proving",
+   "title": "Proving CS Value: Course 1 - Know What You're Proving",
    "average_rating": null
   }
  ]
