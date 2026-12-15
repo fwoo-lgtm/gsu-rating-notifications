@@ -1,5 +1,5 @@
 {
- "refreshed_at": "2026-12-11T13:20:00Z",
+ "refreshed_at": "2026-12-15T13:20:00Z",
  "titles_lazy": true,
  "courses": [
   {
@@ -3503,7 +3503,7 @@
   {
    "course_id": "dyhn4ot7xxof",
    "slug": "space-course-jp",
-   "title": "Space\u6a5f\u80fd\u306e\u6d3b\u7528\u30e6\u30fc\u30b9\u30b1\u30fc\u30b9\u3068\u8a2d\u5b9a\u65b9\u6cd5\uff08\u304a\u5ba2\u69d8\u5c02\u7528\u30dd\u30fc\u30bf\u30eb\uff09",
+   "title": "Space機能の活用ユースケースと設定方法（お客様専用ポータル）",
    "average_rating": null
   },
   {
@@ -3552,6 +3552,54 @@
    "course_id": "1qnhk9ahpu1xc",
    "slug": "proving-cs-value-course-1-know-what-youre-proving",
    "title": "Proving CS Value: Course 1 - Know What You're Proving",
+   "average_rating": null
+  },
+  {
+   "course_id": "7vuxp3ux6v93",
+   "slug": "staircase-ai-relationship-resolution",
+   "title": "Staircase AI Relationship Resolution（リレーションシップ解決）入門ガイド",
+   "average_rating": null
+  },
+  {
+   "course_id": "1kia25cd4xooj",
+   "slug": "insights-to-action-staircase-gainsight-cs-skills-badge-exam",
+   "title": "Insights to Action: Staircase + Gainsight CS Skills Badge Exam",
+   "average_rating": null
+  },
+  {
+   "course_id": "2z1b8o5cz0tv8",
+   "slug": "cs-staircase-run-is-it-working",
+   "title": "Course 6: RUN: Is It Working? How to Know the Staircase and Gainsight Workflow Is Paying Off",
+   "average_rating": null
+  },
+  {
+   "course_id": "8c25lqriuhvb",
+   "slug": "cs-staircase-walk-weekly-rhythm",
+   "title": "Course 5: WALK: Building Your Weekly Rhythm with CS and Staircase",
+   "average_rating": null
+  },
+  {
+   "course_id": "1jq1npuafktg3",
+   "slug": "cs-staircase-crawl-alert-response",
+   "title": "Course 4: CRAWL: When Staircase Fires an Alert, What You Do Next",
+   "average_rating": null
+  },
+  {
+   "course_id": "3e0cyw4dy7nbd",
+   "slug": "cs-staircase-two-health-models",
+   "title": "Course 3: Making Sense of Two Health Models",
+   "average_rating": null
+  },
+  {
+   "course_id": "12wt6leuhw6cc",
+   "slug": "cs-staircase-day-in-the-life",
+   "title": "Course 2: Day in the Life: A CSM Running Both Tools",
+   "average_rating": null
+  },
+  {
+   "course_id": "2erwvs365sk1a",
+   "slug": "cs-staircase-why-both",
+   "title": "Course 1: Why Both? The Case for Running CS and Staircase Together",
    "average_rating": null
   }
  ]
