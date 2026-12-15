@@ -120,6 +120,90 @@
       ],
       "basis": "title prefix 'CC:'",
       "inferred_on": "2026-12-10"
+    },
+    "staircase-ai-accounts-overview": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "staircase-ai-admin-setup-essentials": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "staircase-ai-best-practices": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "staircase-ai-executive-dashboard": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "staircase-ai-health-score": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "introduction-to-staircase-ai": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "staircase-ai-reports": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "staircase-ai-setting-up-alerts": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "staircase-ai-value-measurement-guide": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "use-seo-and-aeo-to-get-your-academy-seen": {
+      "codes": [
+        "SJ"
+      ],
+      "basis": "Skilljar admin course on AI Discoverability/SEO for academies",
+      "inferred_on": "2026-12-15"
+    },
+    "promote-content-and-drive-visibility": {
+      "codes": [
+        "SJ"
+      ],
+      "basis": "Skilljar admin course on promoting training and registrations",
+      "inferred_on": "2026-12-15"
+    },
+    "ai-essentials-for-customer-education-teams-from-prompt-to-published": {
+      "codes": [
+        "SJ"
+      ],
+      "basis": "Customer education/Skilljar workflow course for CE teams",
+      "inferred_on": "2026-12-15"
     }
   }
 }
