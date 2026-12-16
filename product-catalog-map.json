@@ -204,6 +204,48 @@
       ],
       "basis": "Customer education/Skilljar workflow course for CE teams",
       "inferred_on": "2026-12-15"
+    },
+    "staircase-ai-get-instant-insights-with-ask-staircase": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-16"
+    },
+    "train-the-trainer-gainsight-launch-training-for-staircase-ai-teams": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Train the Trainer course explicitly for Staircase AI teams",
+      "inferred_on": "2026-12-16"
+    },
+    "cc-customer-community-introduction": {
+      "codes": [
+        "CC"
+      ],
+      "basis": "Title prefix 'CC:'",
+      "inferred_on": "2026-12-16"
+    },
+    "knowledge-base-training": {
+      "codes": [
+        "CC"
+      ],
+      "basis": "Title prefix 'CC:' (CC: Build a Knowledge Base Customers Can Use)",
+      "inferred_on": "2026-12-16"
+    },
+    "aiai-essentials-for-community-managers": {
+      "codes": [
+        "CC"
+      ],
+      "basis": "AI essentials for community managers on the community platform",
+      "inferred_on": "2026-12-16"
+    },
+    "px-knowledge-center-bot": {
+      "codes": [
+        "PX"
+      ],
+      "basis": "Title prefix 'PX:'",
+      "inferred_on": "2026-12-16"
     }
   }
 }
