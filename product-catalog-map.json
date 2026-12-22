@@ -1,258 +1,265 @@
 {
- "by_slug": {},
- "by_title": {},
- "by_slug_inferred": {
-  "data-management-in-gainsight": {
-   "codes": [
-    "CS"
-   ],
-   "basis": "title prefix 'CS Admin'",
-   "inferred_on": "2026-11-23"
-  },
-  "gainsight-foundations-nxt-fka-101": {
-   "codes": [
-    "CS"
-   ],
-   "basis": "Title starts with 'CS End User'",
-   "inferred_on": "2026-11-24"
-  },
-  "cs-end-user-360": {
-   "codes": [
-    "CS"
-   ],
-   "basis": "title prefix 'CS End User'",
-   "inferred_on": "2026-11-26"
-  },
-  "bundle-and-sell-training-with-plans": {
-   "codes": [
-    "SJ"
-   ],
-   "basis": "course about the Skilljar product (Plans)",
-   "inferred_on": "2026-11-26"
-  },
-  "skilljar-certified-professional-exam": {
-   "codes": [
-    "SJ"
-   ],
-   "basis": "Course is about the Skilljar product itself (Skilljar Admin Professional Exam)",
-   "inferred_on": "2026-11-27"
-  },
-  "px-analytics": {
-   "codes": [
-    "PX"
-   ],
-   "basis": "title prefix 'PX:'",
-   "inferred_on": "2026-12-04"
-  },
-  "cs-end-user-introduction-to-the-customer-360-c360": {
-   "codes": [
-    "CS"
-   ],
-   "basis": "title prefix 'CS End User'",
-   "inferred_on": "2026-12-04"
-  },
-  "cs-end-user-introduction-to-timeline": {
-   "codes": [
-    "CS"
-   ],
-   "basis": "title prefix 'CS End User'",
-   "inferred_on": "2026-12-04"
-  },
-  "cs-end-user-introduction-to-cockpit": {
-   "codes": [
-    "CS"
-   ],
-   "basis": "title prefix 'CS End User'",
-   "inferred_on": "2026-12-04"
-  },
-  "cs-end-user-introduction-to-gainsight-home": {
-   "codes": [
-    "CS"
-   ],
-   "basis": "title prefix 'CS End User'",
-   "inferred_on": "2026-12-04"
-  },
-  "cs-end-user-introduction-to-reports-dashboards": {
-   "codes": [
-    "CS"
-   ],
-   "basis": "title prefix 'CS End User'",
-   "inferred_on": "2026-12-04"
-  },
-  "cs-end-user-introduction-to-success-plans": {
-   "codes": [
-    "CS"
-   ],
-   "basis": "title prefix 'CS End User'",
-   "inferred_on": "2026-12-04"
-  },
-  "cs-end-user-introduction-to-scorecards": {
-   "codes": [
-    "CS"
-   ],
-   "basis": "title prefix 'CS End User'",
-   "inferred_on": "2026-12-04"
-  },
-  "creating-and-managing-groups": {
-   "codes": [
-    "CC"
-   ],
-   "basis": "title prefix 'CC:'",
-   "inferred_on": "2026-12-04"
-  },
-  "skilljar-prepare-for-your-lms-migration": {
-   "codes": [
-    "SJ"
-   ],
-   "basis": "Course is about the Skilljar product itself (LMS migration to Skilljar)",
-   "inferred_on": "2026-12-07"
-  },
-  "cs-end-user-day-in-the-life-of-how-a-csm-uses-gainsight": {
-   "codes": [
-    "CS"
-   ],
-   "basis": "title prefix 'CS End User'",
-   "inferred_on": "2026-12-10"
-  },
-  "digital-hub-analytics": {
-   "codes": [
-    "CC"
-   ],
-   "basis": "title prefix 'CC:'",
-   "inferred_on": "2026-12-10"
-  },
-  "staircase-ai-accounts-overview": {
-   "codes": [
-    "ST"
-   ],
-   "basis": "Course title starts with 'Staircase AI'",
-   "inferred_on": "2026-12-15"
-  },
-  "staircase-ai-admin-setup-essentials": {
-   "codes": [
-    "ST"
-   ],
-   "basis": "Course title starts with 'Staircase AI'",
-   "inferred_on": "2026-12-15"
-  },
-  "staircase-ai-best-practices": {
-   "codes": [
-    "ST"
-   ],
-   "basis": "Course title starts with 'Staircase AI'",
-   "inferred_on": "2026-12-15"
-  },
-  "staircase-ai-executive-dashboard": {
-   "codes": [
-    "ST"
-   ],
-   "basis": "Course title starts with 'Staircase AI'",
-   "inferred_on": "2026-12-15"
-  },
-  "staircase-ai-health-score": {
-   "codes": [
-    "ST"
-   ],
-   "basis": "Course title starts with 'Staircase AI'",
-   "inferred_on": "2026-12-15"
-  },
-  "introduction-to-staircase-ai": {
-   "codes": [
-    "ST"
-   ],
-   "basis": "Course title starts with 'Staircase AI'",
-   "inferred_on": "2026-12-15"
-  },
-  "staircase-ai-reports": {
-   "codes": [
-    "ST"
-   ],
-   "basis": "Course title starts with 'Staircase AI'",
-   "inferred_on": "2026-12-15"
-  },
-  "staircase-ai-setting-up-alerts": {
-   "codes": [
-    "ST"
-   ],
-   "basis": "Course title starts with 'Staircase AI'",
-   "inferred_on": "2026-12-15"
-  },
-  "staircase-ai-value-measurement-guide": {
-   "codes": [
-    "ST"
-   ],
-   "basis": "Course title starts with 'Staircase AI'",
-   "inferred_on": "2026-12-15"
-  },
-  "use-seo-and-aeo-to-get-your-academy-seen": {
-   "codes": [
-    "SJ"
-   ],
-   "basis": "Skilljar admin course on AI Discoverability/SEO for academies",
-   "inferred_on": "2026-12-15"
-  },
-  "promote-content-and-drive-visibility": {
-   "codes": [
-    "SJ"
-   ],
-   "basis": "Skilljar admin course on promoting training and registrations",
-   "inferred_on": "2026-12-15"
-  },
-  "ai-essentials-for-customer-education-teams-from-prompt-to-published": {
-   "codes": [
-    "SJ"
-   ],
-   "basis": "Customer education/Skilljar workflow course for CE teams",
-   "inferred_on": "2026-12-15"
-  },
-  "staircase-ai-get-instant-insights-with-ask-staircase": {
-   "codes": [
-    "ST"
-   ],
-   "basis": "Course title starts with 'Staircase AI'",
-   "inferred_on": "2026-12-16"
-  },
-  "train-the-trainer-gainsight-launch-training-for-staircase-ai-teams": {
-   "codes": [
-    "ST"
-   ],
-   "basis": "Train the Trainer course explicitly for Staircase AI teams",
-   "inferred_on": "2026-12-16"
-  },
-  "cc-customer-community-introduction": {
-   "codes": [
-    "CC"
-   ],
-   "basis": "Title prefix 'CC:'",
-   "inferred_on": "2026-12-16"
-  },
-  "knowledge-base-training": {
-   "codes": [
-    "CC"
-   ],
-   "basis": "Title prefix 'CC:' (CC: Build a Knowledge Base Customers Can Use)",
-   "inferred_on": "2026-12-16"
-  },
-  "aiai-essentials-for-community-managers": {
-   "codes": [
-    "CC"
-   ],
-   "basis": "AI essentials for community managers on the community platform",
-   "inferred_on": "2026-12-16"
-  },
-  "px-knowledge-center-bot": {
-   "codes": [
-    "PX"
-   ],
-   "basis": "Title prefix 'PX:'",
-   "inferred_on": "2026-12-16"
-  },
-  "px-engagements": {
-   "codes": [
-    "PX"
-   ],
-   "basis": "title prefix 'PX:' and sibling px-* slugs",
-   "inferred_on": "2026-12-21"
+  "by_slug": {},
+  "by_title": {},
+  "by_slug_inferred": {
+    "data-management-in-gainsight": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS Admin'",
+      "inferred_on": "2026-11-23"
+    },
+    "gainsight-foundations-nxt-fka-101": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "Title starts with 'CS End User'",
+      "inferred_on": "2026-11-24"
+    },
+    "cs-end-user-360": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-11-26"
+    },
+    "bundle-and-sell-training-with-plans": {
+      "codes": [
+        "SJ"
+      ],
+      "basis": "course about the Skilljar product (Plans)",
+      "inferred_on": "2026-11-26"
+    },
+    "skilljar-certified-professional-exam": {
+      "codes": [
+        "SJ"
+      ],
+      "basis": "Course is about the Skilljar product itself (Skilljar Admin Professional Exam)",
+      "inferred_on": "2026-11-27"
+    },
+    "px-analytics": {
+      "codes": [
+        "PX"
+      ],
+      "basis": "title prefix 'PX:'",
+      "inferred_on": "2026-12-04"
+    },
+    "cs-end-user-introduction-to-the-customer-360-c360": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-12-04"
+    },
+    "cs-end-user-introduction-to-timeline": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-12-04"
+    },
+    "cs-end-user-introduction-to-cockpit": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-12-04"
+    },
+    "cs-end-user-introduction-to-gainsight-home": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-12-04"
+    },
+    "cs-end-user-introduction-to-reports-dashboards": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-12-04"
+    },
+    "cs-end-user-introduction-to-success-plans": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-12-04"
+    },
+    "cs-end-user-introduction-to-scorecards": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-12-04"
+    },
+    "creating-and-managing-groups": {
+      "codes": [
+        "CC"
+      ],
+      "basis": "title prefix 'CC:'",
+      "inferred_on": "2026-12-04"
+    },
+    "skilljar-prepare-for-your-lms-migration": {
+      "codes": [
+        "SJ"
+      ],
+      "basis": "Course is about the Skilljar product itself (LMS migration to Skilljar)",
+      "inferred_on": "2026-12-07"
+    },
+    "cs-end-user-day-in-the-life-of-how-a-csm-uses-gainsight": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "title prefix 'CS End User'",
+      "inferred_on": "2026-12-10"
+    },
+    "digital-hub-analytics": {
+      "codes": [
+        "CC"
+      ],
+      "basis": "title prefix 'CC:'",
+      "inferred_on": "2026-12-10"
+    },
+    "staircase-ai-accounts-overview": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "staircase-ai-admin-setup-essentials": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "staircase-ai-best-practices": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "staircase-ai-executive-dashboard": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "staircase-ai-health-score": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "introduction-to-staircase-ai": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "staircase-ai-reports": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "staircase-ai-setting-up-alerts": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "staircase-ai-value-measurement-guide": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-15"
+    },
+    "use-seo-and-aeo-to-get-your-academy-seen": {
+      "codes": [
+        "SJ"
+      ],
+      "basis": "Skilljar admin course on AI Discoverability/SEO for academies",
+      "inferred_on": "2026-12-15"
+    },
+    "promote-content-and-drive-visibility": {
+      "codes": [
+        "SJ"
+      ],
+      "basis": "Skilljar admin course on promoting training and registrations",
+      "inferred_on": "2026-12-15"
+    },
+    "ai-essentials-for-customer-education-teams-from-prompt-to-published": {
+      "codes": [
+        "SJ"
+      ],
+      "basis": "Customer education/Skilljar workflow course for CE teams",
+      "inferred_on": "2026-12-15"
+    },
+    "staircase-ai-get-instant-insights-with-ask-staircase": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Course title starts with 'Staircase AI'",
+      "inferred_on": "2026-12-16"
+    },
+    "train-the-trainer-gainsight-launch-training-for-staircase-ai-teams": {
+      "codes": [
+        "ST"
+      ],
+      "basis": "Train the Trainer course explicitly for Staircase AI teams",
+      "inferred_on": "2026-12-16"
+    },
+    "cc-customer-community-introduction": {
+      "codes": [
+        "CC"
+      ],
+      "basis": "Title prefix 'CC:'",
+      "inferred_on": "2026-12-16"
+    },
+    "knowledge-base-training": {
+      "codes": [
+        "CC"
+      ],
+      "basis": "Title prefix 'CC:' (CC: Build a Knowledge Base Customers Can Use)",
+      "inferred_on": "2026-12-16"
+    },
+    "aiai-essentials-for-community-managers": {
+      "codes": [
+        "CC"
+      ],
+      "basis": "AI essentials for community managers on the community platform",
+      "inferred_on": "2026-12-16"
+    },
+    "px-knowledge-center-bot": {
+      "codes": [
+        "PX"
+      ],
+      "basis": "Title prefix 'PX:'",
+      "inferred_on": "2026-12-16"
+    },
+    "px-engagements": {
+      "codes": [
+        "PX"
+      ],
+      "basis": "title prefix 'PX:' and sibling px-* slugs",
+      "inferred_on": "2026-12-21"
+    },
+    "admin-renewal-center": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "Course title starts with 'CS Admin'",
+      "inferred_on": "2026-12-22"
+    }
   }
- }
 }
