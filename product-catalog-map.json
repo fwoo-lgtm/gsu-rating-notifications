@@ -260,6 +260,13 @@
       ],
       "basis": "Course title starts with 'CS Admin'",
       "inferred_on": "2026-12-22"
+    },
+    "ce-creating-and-managing-certificates": {
+      "codes": [
+        "CE"
+      ],
+      "basis": "title prefix 'CE:'",
+      "inferred_on": "2026-12-24"
     }
   }
 }
