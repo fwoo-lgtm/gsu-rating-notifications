@@ -1,5 +1,5 @@
 {
- "refreshed_at": "2026-12-15T13:20:00Z",
+ "refreshed_at": "2026-12-28T13:11:23Z",
  "titles_lazy": true,
  "courses": [
   {
@@ -66,6 +66,12 @@
    "course_id": "12nd2ssqzd833",
    "slug": "gainsight-end-user-practice-exercises",
    "title": null,
+   "average_rating": null
+  },
+  {
+   "course_id": "12wt6leuhw6cc",
+   "slug": "cs-staircase-day-in-the-life",
+   "title": "Course 2: Day in the Life: A CSM Running Both Tools",
    "average_rating": null
   },
   {
@@ -168,6 +174,12 @@
    "course_id": "170p95ce52rne",
    "slug": "rules-engine-recovery-jp",
    "title": null,
+   "average_rating": null
+  },
+  {
+   "course_id": "176xmj14vpfur",
+   "slug": "cc-show-the-roi-of-your-community",
+   "title": "CC: Show the ROI of Your Community",
    "average_rating": null
   },
   {
@@ -447,6 +459,12 @@
    "average_rating": null
   },
   {
+   "course_id": "1jq1npuafktg3",
+   "slug": "cs-staircase-crawl-alert-response",
+   "title": "Course 4: CRAWL: When Staircase Fires an Alert, What You Do Next",
+   "average_rating": null
+  },
+  {
    "course_id": "1juax179562hk",
    "slug": "quick-tip-what-are-gainsight-scorecards",
    "title": null,
@@ -468,6 +486,12 @@
    "course_id": "1kfwtj02b82j8",
    "slug": "cs-admin-getting-started-with-copilot",
    "title": null,
+   "average_rating": null
+  },
+  {
+   "course_id": "1kia25cd4xooj",
+   "slug": "insights-to-action-staircase-gainsight-cs-skills-badge-exam",
+   "title": "Insights to Action: Staircase + Gainsight CS Skills Badge Exam",
    "average_rating": null
   },
   {
@@ -600,6 +624,12 @@
    "course_id": "1qcc8mpxyfxp9",
    "slug": "staircase-ai-value-measurement-guide",
    "title": null,
+   "average_rating": null
+  },
+  {
+   "course_id": "1qnhk9ahpu1xc",
+   "slug": "proving-cs-value-course-1-know-what-youre-proving",
+   "title": "Proving CS Value: Course 1 - Know What You're Proving",
    "average_rating": null
   },
   {
@@ -807,6 +837,18 @@
    "average_rating": null
   },
   {
+   "course_id": "1xxtidzr1vdmc",
+   "slug": "proving-cs-value-course-3-get-in-the-room-and-make-it-land",
+   "title": "Proving CS Value: Course 3 - Get in the Room and Make It Land",
+   "average_rating": null
+  },
+  {
+   "course_id": "1y3iauskynlg3",
+   "slug": "5-practice-limits-and-a-worked-example",
+   "title": "5. Practice: limits and a worked example",
+   "average_rating": null
+  },
+  {
    "course_id": "1yf039rciq4xm",
    "slug": "cs-end-user-group-send",
    "title": null,
@@ -816,6 +858,12 @@
    "course_id": "1yhn1yl8lxt9y",
    "slug": "cc-ideation-overview",
    "title": null,
+   "average_rating": null
+  },
+  {
+   "course_id": "1yxftsj8d2t8w",
+   "slug": "3-build-the-academy",
+   "title": "3. Build the academy",
    "average_rating": null
   },
   {
@@ -1239,6 +1287,12 @@
    "average_rating": null
   },
   {
+   "course_id": "2erwvs365sk1a",
+   "slug": "cs-staircase-why-both",
+   "title": "Course 1: Why Both? The Case for Running CS and Staircase Together",
+   "average_rating": null
+  },
+  {
    "course_id": "2f386hwxenvf7",
    "slug": "stage-4-enable-and-launch",
    "title": null,
@@ -1266,6 +1320,12 @@
    "course_id": "2gpt59fq7zxl7",
    "slug": "ai-staircase-ai-executive-dashboard",
    "title": null,
+   "average_rating": null
+  },
+  {
+   "course_id": "2gsvj95xg8yd2",
+   "slug": "skilljar-prepare-for-your-lms-migration",
+   "title": "Skilljar: Prepare for Your LMS Migration",
    "average_rating": null
   },
   {
@@ -1335,6 +1395,12 @@
    "average_rating": null
   },
   {
+   "course_id": "2j0ui5frjml6e",
+   "slug": "staircase-ai-get-instant-insights-with-ask-staircase",
+   "title": "Staircase AI: Get Instant Insights with Ask Staircase",
+   "average_rating": null
+  },
+  {
    "course_id": "2j9040ouw1pr1",
    "slug": "quick-tip-how-to-increase-upsells-cross-sells-and-expansions-with-gainsight-px-cs",
    "title": null,
@@ -1350,6 +1416,12 @@
    "course_id": "2k2ze23k7yfnp",
    "slug": "separator-customer-communities-cc-training-courses",
    "title": null,
+   "average_rating": null
+  },
+  {
+   "course_id": "2kpd73odfr0wb",
+   "slug": "proving-cs-value-course-4-make-it-stick",
+   "title": "Proving CS Value: Course 4 - Make It Stick",
    "average_rating": null
   },
   {
@@ -1623,6 +1695,12 @@
    "average_rating": null
   },
   {
+   "course_id": "2vses69yuq8m",
+   "slug": "proving-cs-value-course-2-build-the-business-case",
+   "title": "Proving CS Value: Course 2 - Build the Business Case",
+   "average_rating": null
+  },
+  {
    "course_id": "2w31lvr2my945",
    "slug": "manage-students-in-skilljar",
    "title": null,
@@ -1698,6 +1776,12 @@
    "course_id": "2ymk3vr03q5cv",
    "slug": "admin-practical-data-designer",
    "title": null,
+   "average_rating": null
+  },
+  {
+   "course_id": "2z1b8o5cz0tv8",
+   "slug": "cs-staircase-run-is-it-working",
+   "title": "Course 6: RUN: Is It Working? How to Know the Staircase and Gainsight Workflow Is Paying Off",
    "average_rating": null
   },
   {
@@ -1812,6 +1896,12 @@
    "course_id": "330ovamq8evrq",
    "slug": "px-engagements",
    "title": "PX: Engagements",
+   "average_rating": null
+  },
+  {
+   "course_id": "335a54jhy33f4",
+   "slug": "gainsight-customer-retention-platform-pitch-marketing-team",
+   "title": "Gainsight Customer Retention Platform Pitch - Marketing Team",
    "average_rating": null
   },
   {
@@ -2055,6 +2145,12 @@
    "average_rating": null
   },
   {
+   "course_id": "3e0cyw4dy7nbd",
+   "slug": "cs-staircase-two-health-models",
+   "title": "Course 3: Making Sense of Two Health Models",
+   "average_rating": null
+  },
+  {
    "course_id": "3ejfu9mrs19f8",
    "slug": "quick-tour-how-to-add-users-from-external-systems-in-gainsight-user-management",
    "title": null,
@@ -2283,6 +2379,12 @@
    "average_rating": null
   },
   {
+   "course_id": "3oiy2cgxs63le",
+   "slug": "4-validate-launch-and-hand-over",
+   "title": "4. Validate, launch and hand over",
+   "average_rating": null
+  },
+  {
    "course_id": "3otipphhr1gu3",
    "slug": "getting-the-most-out-of-your-skilljar-data",
    "title": null,
@@ -2298,6 +2400,12 @@
    "course_id": "3oyhgr5bc43ts",
    "slug": "understand-learning-objectives",
    "title": null,
+   "average_rating": null
+  },
+  {
+   "course_id": "3p00tw9y7kmbl",
+   "slug": "1-how-a-skilljar-implementation-works",
+   "title": "1. How a Skilljar implementation works",
    "average_rating": null
   },
   {
@@ -2607,9 +2715,21 @@
    "average_rating": null
   },
   {
+   "course_id": "7vuxp3ux6v93",
+   "slug": "staircase-ai-relationship-resolution",
+   "title": "Staircase AI Relationship Resolution\uff08\u30ea\u30ec\u30fc\u30b7\u30e7\u30f3\u30b7\u30c3\u30d7\u89e3\u6c7a\uff09\u5165\u9580\u30ac\u30a4\u30c9",
+   "average_rating": null
+  },
+  {
    "course_id": "7wgpdr8h7yxt",
    "slug": "3-course",
    "title": null,
+   "average_rating": null
+  },
+  {
+   "course_id": "8c25lqriuhvb",
+   "slug": "cs-staircase-walk-weekly-rhythm",
+   "title": "Course 5: WALK: Building Your Weekly Rhythm with CS and Staircase",
    "average_rating": null
   },
   {
@@ -2787,6 +2907,12 @@
    "average_rating": null
   },
   {
+   "course_id": "d1duz3szqk9j",
+   "slug": "2-plan-the-implementation",
+   "title": "2. Plan the implementation",
+   "average_rating": null
+  },
+  {
    "course_id": "db80olczzg7i",
    "slug": "admin-practical-scorecards",
    "title": null,
@@ -2814,6 +2940,12 @@
    "course_id": "dy2jx0n7dweb",
    "slug": "signing-in-as-a-student",
    "title": null,
+   "average_rating": null
+  },
+  {
+   "course_id": "dyhn4ot7xxof",
+   "slug": "space-course-jp",
+   "title": "Space\u6a5f\u80fd\u306e\u6d3b\u7528\u30e6\u30fc\u30b9\u30b1\u30fc\u30b9\u3068\u8a2d\u5b9a\u65b9\u6cd5\uff08\u304a\u5ba2\u69d8\u5c02\u7528\u30dd\u30fc\u30bf\u30eb\uff09",
    "average_rating": null
   },
   {
@@ -3105,12 +3237,6 @@
    "average_rating": null
   },
   {
-   "course_id": "od7iqzq22nzy",
-   "slug": "admin-training-lite",
-   "title": null,
-   "average_rating": null
-  },
-  {
    "course_id": "ofncxiil099s",
    "slug": "staircase-ai-onboarding-best-practices-for-solutions-architects",
    "title": null,
@@ -3192,6 +3318,12 @@
    "course_id": "qxiaox932fm",
    "slug": "separator-learning-paths",
    "title": null,
+   "average_rating": null
+  },
+  {
+   "course_id": "qy03j7kvlvhl",
+   "slug": "skilljar-cc-building-a-unified-academy-and-community-strategy",
+   "title": "Skilljar + CC: Building a Unified Academy and Community Strategy",
    "average_rating": null
   },
   {
@@ -3462,144 +3594,6 @@
    "course_id": "zwbccy51d841",
    "slug": "cs-end-user-introduction-to-reports-dashboards",
    "title": null,
-   "average_rating": null
-  },
-  {
-   "course_id": "2j0ui5frjml6e",
-   "slug": "staircase-ai-get-instant-insights-with-ask-staircase",
-   "title": "Staircase AI: Get Instant Insights with Ask Staircase",
-   "average_rating": null
-  },
-  {
-   "course_id": "1y3iauskynlg3",
-   "slug": "5-practice-limits-and-a-worked-example",
-   "title": "5. Practice: limits and a worked example",
-   "average_rating": null
-  },
-  {
-   "course_id": "3oiy2cgxs63le",
-   "slug": "4-validate-launch-and-hand-over",
-   "title": "4. Validate, launch and hand over",
-   "average_rating": null
-  },
-  {
-   "course_id": "1yxftsj8d2t8w",
-   "slug": "3-build-the-academy",
-   "title": "3. Build the academy",
-   "average_rating": null
-  },
-  {
-   "course_id": "d1duz3szqk9j",
-   "slug": "2-plan-the-implementation",
-   "title": "2. Plan the implementation",
-   "average_rating": null
-  },
-  {
-   "course_id": "3p00tw9y7kmbl",
-   "slug": "1-how-a-skilljar-implementation-works",
-   "title": "1. How a Skilljar implementation works",
-   "average_rating": null
-  },
-  {
-   "course_id": "dyhn4ot7xxof",
-   "slug": "space-course-jp",
-   "title": "Space\u6a5f\u80fd\u306e\u6d3b\u7528\u30e6\u30fc\u30b9\u30b1\u30fc\u30b9\u3068\u8a2d\u5b9a\u65b9\u6cd5\uff08\u304a\u5ba2\u69d8\u5c02\u7528\u30dd\u30fc\u30bf\u30eb\uff09",
-   "average_rating": null
-  },
-  {
-   "course_id": "2gsvj95xg8yd2",
-   "slug": "skilljar-prepare-for-your-lms-migration",
-   "title": "Skilljar: Prepare for Your LMS Migration",
-   "average_rating": null
-  },
-  {
-   "course_id": "qy03j7kvlvhl",
-   "slug": "skilljar-cc-building-a-unified-academy-and-community-strategy",
-   "title": "Skilljar + CC: Building a Unified Academy and Community Strategy",
-   "average_rating": null
-  },
-  {
-   "course_id": "176xmj14vpfur",
-   "slug": "cc-show-the-roi-of-your-community",
-   "title": "CC: Show the ROI of Your Community",
-   "average_rating": null
-  },
-  {
-   "course_id": "335a54jhy33f4",
-   "slug": "gainsight-customer-retention-platform-pitch-marketing-team",
-   "title": "Gainsight Customer Retention Platform Pitch - Marketing Team",
-   "average_rating": null
-  },
-  {
-   "course_id": "2kpd73odfr0wb",
-   "slug": "proving-cs-value-course-4-make-it-stick",
-   "title": "Proving CS Value: Course 4 - Make It Stick",
-   "average_rating": null
-  },
-  {
-   "course_id": "1xxtidzr1vdmc",
-   "slug": "proving-cs-value-course-3-get-in-the-room-and-make-it-land",
-   "title": "Proving CS Value: Course 3 - Get in the Room and Make It Land",
-   "average_rating": null
-  },
-  {
-   "course_id": "2vses69yuq8m",
-   "slug": "proving-cs-value-course-2-build-the-business-case",
-   "title": "Proving CS Value: Course 2 - Build the Business Case",
-   "average_rating": null
-  },
-  {
-   "course_id": "1qnhk9ahpu1xc",
-   "slug": "proving-cs-value-course-1-know-what-youre-proving",
-   "title": "Proving CS Value: Course 1 - Know What You're Proving",
-   "average_rating": null
-  },
-  {
-   "course_id": "7vuxp3ux6v93",
-   "slug": "staircase-ai-relationship-resolution",
-   "title": "Staircase AI Relationship Resolution\uff08\u30ea\u30ec\u30fc\u30b7\u30e7\u30f3\u30b7\u30c3\u30d7\u89e3\u6c7a\uff09\u5165\u9580\u30ac\u30a4\u30c9",
-   "average_rating": null
-  },
-  {
-   "course_id": "1kia25cd4xooj",
-   "slug": "insights-to-action-staircase-gainsight-cs-skills-badge-exam",
-   "title": "Insights to Action: Staircase + Gainsight CS Skills Badge Exam",
-   "average_rating": null
-  },
-  {
-   "course_id": "2z1b8o5cz0tv8",
-   "slug": "cs-staircase-run-is-it-working",
-   "title": "Course 6: RUN: Is It Working? How to Know the Staircase and Gainsight Workflow Is Paying Off",
-   "average_rating": null
-  },
-  {
-   "course_id": "8c25lqriuhvb",
-   "slug": "cs-staircase-walk-weekly-rhythm",
-   "title": "Course 5: WALK: Building Your Weekly Rhythm with CS and Staircase",
-   "average_rating": null
-  },
-  {
-   "course_id": "1jq1npuafktg3",
-   "slug": "cs-staircase-crawl-alert-response",
-   "title": "Course 4: CRAWL: When Staircase Fires an Alert, What You Do Next",
-   "average_rating": null
-  },
-  {
-   "course_id": "3e0cyw4dy7nbd",
-   "slug": "cs-staircase-two-health-models",
-   "title": "Course 3: Making Sense of Two Health Models",
-   "average_rating": null
-  },
-  {
-   "course_id": "12wt6leuhw6cc",
-   "slug": "cs-staircase-day-in-the-life",
-   "title": "Course 2: Day in the Life: A CSM Running Both Tools",
-   "average_rating": null
-  },
-  {
-   "course_id": "2erwvs365sk1a",
-   "slug": "cs-staircase-why-both",
-   "title": "Course 1: Why Both? The Case for Running CS and Staircase Together",
    "average_rating": null
   }
  ]
