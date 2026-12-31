@@ -274,6 +274,13 @@
       ],
       "basis": "title prefix 'CC:'",
       "inferred_on": "2026-12-30"
+    },
+    "cs-admin-horizon-reports-dashboards": {
+      "codes": [
+        "CS"
+      ],
+      "basis": "Course title starts with 'CS Admin'",
+      "inferred_on": "2026-12-31"
     }
   }
 }
